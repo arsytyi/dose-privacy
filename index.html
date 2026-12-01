@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dose — Privacy Policy / Політика конфіденційності</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F5F7F6;
+      --card: #FFFFFF;
+      --text: #171D1B;
+      --muted: #5A6662;
+      --accent: #1F6F5E;
+      --soft: #E6F2EE;
+      --border: #E3EAE7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1413;
+        --card: #18201E;
+        --text: #E8EFEC;
+        --muted: #9EACA7;
+        --accent: #7AD4BF;
+        --soft: #1C2E29;
+        --border: #283330;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    h2 { font-size: 18px; margin: 22px 0 8px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 15px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    code {
+      background: var(--soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    nav { margin-bottom: 16px; display: flex; gap: 12px; }
+    nav a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="#en">English</a>
+      <a href="#uk">Українська</a>
+    </nav>
+
+    <section id="en" class="card">
+      <span class="badge">Dose · app.dose.reminder</span>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Effective date: November 29, 2026 · Developer: Artem Sytyi · Contact: <a href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a></p>
+
+      <p>Dose is built to keep your health routine private. The Google Play version of Dose works offline and does <strong>not</strong> collect, store on external servers, sell, or share any personal or health data.</p>
+
+      <h2>1. Offline-Only Architecture</h2>
+      <p>The Google Play build explicitly removes <code>android.permission.INTERNET</code> from its manifest (<code>tools:node="remove"</code>). All medications, supplements, schedules, logs, stock counts, and notes remain exclusively in local storage on your device. There are no accounts, no analytics SDKs, and no advertising trackers.</p>
+
+      <h2>2. User-Controlled Backups</h2>
+      <p>When you export a JSON backup via the Android file picker, you choose where to save it (device storage or your own cloud drive). The developer never receives a copy.</p>
+
+      <h2>3. Permissions Used</h2>
+      <ul>
+        <li><code>POST_NOTIFICATIONS</code>: show scheduled intake and restock reminders.</li>
+        <li><code>SCHEDULE_EXACT_ALARM</code>: trigger reminders on time on Android.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code>: restore scheduled local alarms after device reboot.</li>
+        <li><code>VIBRATE</code>: vibrate with reminder notifications.</li>
+        <li><code>com.android.vending.BILLING</code>: verify and restore your one-time <strong>Dose Pro</strong> (full version, <code>dose_pro</code>) purchase through the official Google Play Store app.</li>
+      </ul>
+
+      <h2>4. Payments &amp; 14-Day Trial (Google Play Billing)</h2>
+      <p>Dose offers a 14-day free trial followed by a one-time full-version purchase (<strong>Dose Pro</strong>, <code>dose_pro</code>). All payments are processed directly by Google Play. The developer never sees, receives, or stores payment cards, billing addresses, or financial details. The start date of the 14-day trial is stored <strong>exclusively locally on your device</strong> and is never transmitted off-device.</p>
+
+      <h2>5. Medical Disclaimer</h2>
+      <p>Dose does not replace a doctor's consultation. It is a personal reminder tool and not medical advice. Always consult a doctor or pharmacist before changing your medication or supplement regimen.</p>
+    </section>
+
+    <section id="uk" class="card">
+      <span class="badge">Dose · app.dose.reminder</span>
+      <h1>Політика конфіденційності</h1>
+      <p class="muted">Дата набуття чинності: 29 листопада 2026 року · Розробник: Artem Sytyi · Контакт: <a href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a></p>
+
+      <p>Застосунок Dose створений із фокусом на приватність. Версія для Google Play працює офлайн і <strong>не збирає, не передає на зовнішні сервери, не продає й не розкриває</strong> персональні чи медичні дані.</p>
+
+      <h2>1. Повністю офлайн</h2>
+      <p>У збірці для Google Play дозвіл <code>android.permission.INTERNET</code> примусово видалено з маніфесту Android (<code>tools:node="remove"</code>). Усі препарати, розклади, журнал прийомів, запаси й нотатки зберігаються лише локально на вашому пристрої. Немає акаунтів, аналітики й рекламних трекерів.</p>
+
+      <h2>2. Резервні копії під вашим контролем</h2>
+      <p>Експорт JSON-копії через системний вибір файлів зберігається лише туди, куди ви вкажете самі. Розробник не отримує жодних копій.</p>
+
+      <h2>3. Дозволи Android</h2>
+      <ul>
+        <li><code>POST_NOTIFICATIONS</code> — показ нагадувань про прийом і поповнення запасу.</li>
+        <li><code>SCHEDULE_EXACT_ALARM</code> — вчасний запуск нагадувань у задану хвилину.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code> — відновлення розкладу нагадувань після перезавантаження телефона.</li>
+        <li><code>VIBRATE</code> — вібрація при сповіщенні.</li>
+        <li><code>com.android.vending.BILLING</code> — перевірка та відновлення разової покупки повної версії <strong>Dose Pro</strong> (<code>dose_pro</code>) через Google Play Store.</li>
+      </ul>
+
+      <h2>4. Оплати та 14-денний пробний період (Google Play Billing)</h2>
+      <p>Dose надає 14 днів пробного доступу та разову покупку повної версії (<strong>Dose Pro</strong>, <code>dose_pro</code>). Оплату обробляє виключно Google Play — розробник не бачить і не зберігає платіжних даних. Дата початку пробного періоду зберігається <strong>лише локально на вашому телефоні</strong> і нікуди не передається.</p>
+
+      <h2>5. Медичний дисклеймер</h2>
+      <p>Dose не замінює консультацію лікаря і є інструментом для особистих нагадувань.</p>
+    </section>
+  </div>
+</body>
+</html>
